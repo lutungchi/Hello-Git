@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thời Khóa Biểu - JACK</title>
+    <style>
+        /* Định kiểu cơ bản cho bảng và ô */
+        .schedule-table {
+            width: 80%; /* Chiều rộng bảng */
+            border-collapse: collapse; /* Gộp viền */
+            margin: 20px auto; /* Canh giữa bảng */
+            font-family: Arial, sans-serif;
+        }
+
+        .schedule-table th, .schedule-table td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+            height: 40px; /* Chiều cao cố định cho các ô */
+        }
+
+        .schedule-table th {
+            background-color: #f2f2f2; /* Màu nền cho tiêu đề cột */
+            font-weight: bold;
+        }
+
+        .section-header {
+            width: 10%; /* Chiều rộng cột Sáng/Chiều */
+            font-weight: bold;
+            background-color: #ffcccc; /* Màu nền nổi bật cho Sáng/Chiều */
+            vertical-align: middle;
+            text-align: left;
+        }
+
+        .title-red {
+            color: red;
+            text-align: center;
+            font-size: 2em;
+            margin: 10px 0;
+            font-weight: 900;
+        }
+
+        .jack-signature {
+            font-size: 2.5em;
+            font-weight: bold;
+            font-family: cursive; /* Dùng font chữ mô phỏng chữ ký */
+        }
+    </style>
+</head>
+<body>
+
+    <div style="text-align: left; padding-left: 10%; margin-top: 20px;">
+        <span class="jack-signature"></span> 
+        <span class="title-red" style="display: block; text-align: right; margin-top: -30px; padding-right: 10%;">THỜI KHÓA BIỂU</span>
+    </div>
+    
+    <table class="schedule-table">
+        <thead>
+            <tr>
+                <th style="background: none; border: none;"></th> 
+                <th>Thứ 2</th>
+                <th>Thứ 3</th>
+                <th>Thứ 4</th>
+                <th>Thứ 5</th>
+                <th>Thứ 6</th>
+                <th>Thứ 7</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="4" class="section-header">Sáng</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            
+            <tr>
+                <td rowspan="5" class="section-header">Chiều</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+    
+    </body>
+</html>
